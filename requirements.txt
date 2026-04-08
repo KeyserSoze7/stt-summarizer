@@ -1,0 +1,26 @@
+# ASR
+openai-whisper
+
+# Summarization
+torch>=2.0.0
+transformers==4.46.3
+peft==0.13.2
+accelerate==1.1.1
+bitsandbytes==0.44.1
+huggingface_hub
+sentencepiece
+
+# Chunking
+nltk
+
+# Demo
+gradio>=4.0.0
+
+# Eval (optional, only needed for running eval.py)
+rouge-score
+bert-score
+
+# Training (only needed if running modal_app.py)
+modal>=1.0.0
+datasets==3.1.0
+trl==0.12.1

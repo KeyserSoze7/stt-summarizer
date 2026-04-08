@@ -1,0 +1,6 @@
+PM: Let's get started. Today we finalize Q3 roadmap.
+John: I think mobile redesign should be priority one.
+Sarah: Agreed, and we need to fix backend performance before launch.
+PM: Good. John leads mobile, Sarah handles backend bottlenecks list by Thursday.
+John: We'll need design resources too.
+PM: I'll sort that today. Let's reconvene Monday. Thanks everyone.
